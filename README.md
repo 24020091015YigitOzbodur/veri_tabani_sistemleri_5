@@ -3,7 +3,7 @@
 Bu proje, bir e-ticaret sitesinin temel yapıtaşı olan "Sepet Uygulaması"nın Full-Stack (PHP & MySQL) mimarisiyle sıfırdan geliştirilmiş halidir. Kullanıcılar donanım ürünlerini inceleyebilir, sepete ekleyebilir, adet güncelleyebilir ve dinamik hesaplamalarla siparişi tamamlayabilir.
 
 ## 🚀 Projenin Özellikleri
-* **Dinamik Vitrin:** Veritabanından çekilen ürünlerin Bootstrap 5 kart yapısıyla listelenmesi.
+* **Dinamik Vitrin:** Veritabanından çekilen ürünlerin listelenmesi.
 * **Sepet Yönetimi:** Ürünlerin sepete eklenmesi, miktar kontrolü, sepetten ürün çıkarma ve sepeti tamamen temizleme (CRUD işlemleri).
 * **İlişkisel Veri Yönetimi (SQL JOIN):** Sepet tablosu ile Ürünler tablosunun birleştirilerek ara toplam ve genel toplamların anlık hesaplanması.
 * **Sipariş Tamamlama:** Sepetin onaylanarak siparişin sonuçlandırılması.
